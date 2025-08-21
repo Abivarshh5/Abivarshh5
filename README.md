@@ -1,10 +1,10 @@
 ## Hello! Varshini here👋
 
-🌱 I'm currently pursuing a Bachelor's in Information Technology
-👩🏻‍💻 Python, C, C++, HTML, CSS, JS, MySQL, R
-😄 Pronouns: She
-✨ Passionate in Data Science and AI
-📝 Currently working on a project - 'AI-based Interview Evaluator : Audio-to-Eligibility Prediction System'
+🌱 I'm currently pursuing a Bachelor's in Information Technology<br>
+👩🏻‍💻 Python, C, C++, HTML, CSS, JS, MySQL, R<br>
+😄 Pronouns: She<br>
+✨ Passionate in Data Science and AI<br>
+📝 Currently working on a project - 'AI-based Interview Evaluator : Audio-to-Eligibility Prediction System'<br>
 
 ![](https://komarev.com/ghpvc/?username=Abivarshh5&color=blue)
 
