@@ -4,7 +4,6 @@
 👩🏻‍💻 Python, C, C++, HTML, CSS, JS, MySQL, R<br>
 😄 Pronouns: She<br>
 ✨ Passionate in Data Science and AI<br>
-📝 Currently working on a project - 'AI-based Interview Evaluator : Audio-to-Eligibility Prediction System'<br>
 
 ![](https://komarev.com/ghpvc/?username=Abivarshh5&color=blue)
 
